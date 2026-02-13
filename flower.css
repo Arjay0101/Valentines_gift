@@ -1,0 +1,81 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-image: url("pictures/Ipad wallpaper.jfif");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.container {
+  text-align: center;
+  width: 100%;
+}
+
+.container img {
+  max-width: 90%;
+  height: auto;
+  filter: drop-shadow(5px 5px 15px rgb(231, 229, 229));
+}
+
+/* Icon styling */
+i {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  font-size: 30px;
+  color: rgb(202, 55, 79);
+}
+
+p {
+  font-family: "Lobster Two", sans-serif;
+  padding: 0 10px;
+  width: 70%;
+  max-width: 90%;
+  margin: 20px auto;
+  text-align: center;
+  letter-spacing: 1px;
+  line-height: 30px;
+  color: rgb(137, 38, 55);
+  font-size: 22px;
+}
+
+/* ===== RESPONSIVE ===== */
+
+/* Tablet */
+@media (max-width: 992px) {
+  p {
+    font-size: 20px;
+    line-height: 28px;
+  }
+
+  i {
+    font-size: 28px;
+    top: 12px;
+    left: 12px;
+  }
+
+  .container img {
+    filter: drop-shadow(4px 4px 12px rgb(231, 229, 229));
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  p {
+    font-size: 18px;
+    line-height: 25px;
+    width: 90%;
+  }
+
+  i {
+    font-size: 25px;
+    top: 10px;
+    left: 10px;
+  }
+
+  .container img {
+    filter: drop-shadow(3px 3px 10px rgb(231, 229, 229));
+  }
+}
